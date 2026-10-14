@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="136dp"
+    android:height="136dp"
+    android:viewportWidth="136"
+    android:viewportHeight="136">
+
+    <!-- Jar Feet -->
+    <path
+        android:fillColor="@color/forest"
+        android:pathData="M36,126a10,5 0 1,0 20,0a10,5 0 1,0 -20,0" />
+    <path
+        android:fillColor="@color/forest"
+        android:pathData="M74,126a10,5 0 1,0 20,0a10,5 0 1,0 -20,0" />
+
+    <!-- Glass Body Fill & Outline -->
+    <path
+        android:fillColor="@color/glass"
+        android:pathData="M22,40h86v82h-86z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/forest"
+        android:strokeWidth="3"
+        android:pathData="M22,40h86v82h-86z" />
+
+    <!-- Jar Neck & Red Lid -->
+    <path
+        android:fillColor="@color/glass"
+        android:strokeColor="@color/forest"
+        android:strokeWidth="3"
+        android:pathData="M36,31h58v12h-58z" />
+    <path
+        android:fillColor="@color/tomato"
+        android:strokeColor="@color/forest"
+        android:strokeWidth="3"
+        android:pathData="M30,8h70v18h-70z" />
+
+    <!-- Skeptical Eyebrows & Eyes -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/forest"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M44,55 L57,58 M86,55 L73,58" />
+    <path
+        android:fillColor="@color/forest"
+        android:pathData="M48,66a4.5,5.5 0 1,0 9,0a4.5,5.5 0 1,0 -9,0 M74,66a4.5,5.5 0 1,0 9,0a4.5,5.5 0 1,0 -9,0" />
+
+    <!-- Wavy Skeptical Mouth -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/forest"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M56,81 Q60,77 65,81 Q70,85 74,81" />
+
+    <!-- Sweat Drop (Caution/Error) -->
+    <path
+        android:fillColor="@color/glass"
+        android:strokeColor="@color/forest"
+        android:strokeWidth="2"
+        android:pathData="M99,44 Q95,51 99,54 Q103,51 99,44Z" />
+</vector>

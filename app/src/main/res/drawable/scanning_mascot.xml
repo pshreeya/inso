@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="136dp"
+    android:height="136dp"
+    android:viewportWidth="136"
+    android:viewportHeight="136">
+
+    <!-- Jar Feet -->
+    <path
+        android:fillColor="@color/forest"
+        android:pathData="M36,126a10,5 0 1,0 20,0a10,5 0 1,0 -20,0" />
+    <path
+        android:fillColor="@color/forest"
+        android:pathData="M74,126a10,5 0 1,0 20,0a10,5 0 1,0 -20,0" />
+
+    <!-- Glass Body Fill -->
+    <path
+        android:fillColor="@color/glass"
+        android:pathData="M22,40h86v82h-86z" />
+
+    <!-- Body Outline -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/forest"
+        android:strokeWidth="3"
+        android:pathData="M22,40h86v82h-86z" />
+
+    <!-- Jar Neck & Red Lid -->
+    <path
+        android:fillColor="@color/glass"
+        android:strokeColor="@color/forest"
+        android:strokeWidth="3"
+        android:pathData="M36,31h58v12h-58z" />
+    <path
+        android:fillColor="@color/tomato"
+        android:strokeColor="@color/forest"
+        android:strokeWidth="3"
+        android:pathData="M30,8h70v18h-70z" />
+
+    <!-- Wide Scanning Eyes -->
+    <path
+        android:fillColor="@color/forest"
+        android:pathData="M50,63a4.5,5.5 0 1,0 9,0a4.5,5.5 0 1,0 -9,0 M75,63a4.5,5.5 0 1,0 9,0a4.5,5.5 0 1,0 -9,0" />
+
+    <!-- O-shaped Mouth -->
+    <path
+        android:fillColor="@color/forest"
+        android:pathData="M65,78a3.2,3.8 0 1,0 6.4,0a3.2,3.8 0 1,0 -6.4,0" />
+
+    <!-- Magnifying Glass Scan Icon -->
+    <path
+        android:fillColor="#A0FFFFFF"
+        android:strokeColor="@color/forest"
+        android:strokeWidth="3"
+        android:pathData="M102,72a12,12 0 1,0 24,0a12,12 0 1,0 -24,0" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/forest"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M120,83 L128,93" />
+</vector>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "487618800714",
+    "project_id": "aarogya-f5f1b",
+    "storage_bucket": "aarogya-f5f1b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:487618800714:android:97903b5b4f13ed2c330ab3",
+        "android_client_info": {
+          "package_name": "com.example.inso"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlL_eQsGbmuceuiD7F1VCSjiUSAq6Lx_U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

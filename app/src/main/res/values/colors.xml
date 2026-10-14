@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!--    Inso Colors-->
+    <color name="sprout">#8CC084</color>
+    <color name="forest">#2F4A35</color>
+    <color name="cream">#FBF6EC</color>
+    <color name="tomato">#F2734F</color>
+    <color name="butter">#F7C948</color>
+    <color name="glass">#CFE3E8</color>
+
+<!--    Overall App Themes-->
+    <color name="backgroundColor">@color/cream</color>
+    <color name="textColor">@color/forest</color>
+    <color name="green">@color/sprout</color>
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Inso</string>
+    <string name="hint_idle">Point the camera at the ingredients list.</string>
+    <string name="step_reading_label">Reading label…</string>
+    <string name="step_analyzing">Analyzing ingredients…</string>
+    <string name="error_no_ingredients">Couldn\'t find an ingredients list. Try getting closer to the label.</string>
+    <string name="error_analysis_failed">Something went wrong while analyzing. Check your connection and try again.</string>
+</resources>
